@@ -135,6 +135,9 @@ const english = {
         'Designed sales management database schemas and backend APIs from requirements through production release.',
         'Worked on independently deployed services communicating asynchronously through RabbitMQ, and integrated Keycloak SSO.',
         'Optimized PostgreSQL queries and built APIs for third-party supplier management integration.',
+        'Built sales route management and store check-in/check-out modules with visit history tracking.',
+        'Developed exhibition program registration, including image approval by period, reward eligibility checks and reminder notifications.',
+        'Added contract creation from merchant registrations and Excel imports for changing sales route distributors.',
       ],
       tags: ['TypeScript', 'NestJS', 'Node.js', 'PostgreSQL', 'Redis', 'RabbitMQ'],
       url: 'https://dms.finviet.com.vn/',
@@ -152,7 +155,7 @@ const english = {
         'Built device lifecycle features for maintenance, calibration, inspection and safety-inspection schedules, plus device history and state management.',
         'Built monthly and yearly maintenance Excel exports and refined calibration reports, including report filters and center-based device filtering.',
         'Extended calibration reminders to identify devices missing monthly plans, notify branch, regional and general managers, and enable or disable the reminder scheduler through an admin API.',
-        'Created region and branch management modules with database migrations and user relationships, and maintained user validation and category administration.',
+        'Built region and branch management modules with assigned user relationships, accent-insensitive search, pagination, soft deletion and business rule validation.',
         'Implemented password recovery with email templates and maintained notification content, device attachments and file retrieval APIs.',
       ],
       tags: ['TypeScript', 'NestJS', 'TypeORM', 'PostgreSQL', 'Redis', 'Bull', 'ExcelJS', 'Docker'],
@@ -199,6 +202,9 @@ const english = {
         'Sales staff management and employee payroll through third-party payment services.',
       highlights: [
         'Developed the backend from scratch through release, supporting sales staff management and payroll processing.',
+        'Developed salary and bonus payout workflows through NganLuong and integrated the 9Pay payment service.',
+        'Built Airtable synchronization for salary, bonus and penalty data, with notifications when salary and bonus records changed.',
+        'Integrated DocuSign for sending documents for electronic signatures, including access token and webhook handling.',
       ],
       tags: [
         'TypeScript',
@@ -232,7 +238,11 @@ const english = {
       role: 'Backend Developer / DevOps',
       description:
         'A shoe-care platform for choosing care services, buying accessories, and checking shoe condition.',
-      highlights: [],
+      highlights: [
+        'Developed Tiki order processing and synchronized orders, products, services and payment details with Airtable.',
+        'Built an SMS OTP module with Redis-based code expiration and resend rate limiting.',
+        'Extended content modules for articles, categories, hashtags and comments, and added a delivery address module.',
+      ],
       tags: ['JavaScript', 'Strapi CMS', 'Node.js', 'Redis', 'MongoDB'],
       url: 'https://extrim.vn/',
     },
@@ -373,6 +383,9 @@ const vietnamese = {
         'Thiết kế cơ sở dữ liệu và API quản lý nhân viên kinh doanh, từ phân tích yêu cầu đến triển khai thực tế.',
         'Tham gia kiến trúc dịch vụ triển khai độc lập, giao tiếp bất đồng bộ qua RabbitMQ và tích hợp đăng nhập một lần bằng Keycloak.',
         'Tối ưu truy vấn PostgreSQL và xây dựng API tích hợp hệ thống quản lý nhà cung cấp bên thứ ba.',
+        'Xây dựng module quản lý tuyến bán hàng, check-in/check-out tại điểm bán và theo dõi lịch sử viếng thăm.',
+        'Phát triển module đăng ký chương trình trưng bày, xử lý duyệt ảnh theo kỳ, điều kiện nhận thưởng và thông báo nhắc việc.',
+        'Bổ sung luồng tạo hợp đồng từ đăng ký của điểm bán và chuyển nhà phân phối cho tuyến bán hàng qua import Excel.',
       ],
     },
     {
@@ -387,7 +400,7 @@ const vietnamese = {
         'Phát triển quản lý vòng đời thiết bị cho bảo trì, hiệu chuẩn, kiểm tra và kiểm tra an toàn; đồng thời xử lý lịch sử và trạng thái thiết bị.',
         'Xây dựng chức năng xuất Excel bảo trì theo tháng và năm, điều chỉnh báo cáo hiệu chuẩn, bộ lọc báo cáo và lọc thiết bị theo trung tâm.',
         'Mở rộng nhắc việc hiệu chuẩn để phát hiện thiết bị chưa có kế hoạch tháng, gửi thông báo cho phụ trách chi nhánh, quản lý vùng và quản lý chung; bổ sung API quản trị bật/tắt lịch nhắc việc.',
-        'Tạo module quản lý vùng và chi nhánh cùng migration cơ sở dữ liệu và quan hệ với người dùng; duy trì kiểm tra dữ liệu người dùng và quản trị danh mục.',
+        'Xây dựng module quản lý vùng và chi nhánh, liên kết người phụ trách; hỗ trợ tìm kiếm không dấu, phân trang, xóa mềm và kiểm tra ràng buộc nghiệp vụ.',
         'Triển khai khôi phục mật khẩu qua email template, đồng thời duy trì nội dung thông báo, tệp đính kèm thiết bị và API truy xuất tệp.',
       ],
     },
@@ -414,6 +427,9 @@ const vietnamese = {
         'Quản lý nhân viên kinh doanh và chi trả lương qua dịch vụ thanh toán bên thứ ba.',
       highlights: [
         'Xây dựng backend từ đầu đến khi phát hành, hỗ trợ quản lý nhân viên kinh doanh và xử lý thanh toán lương.',
+        'Phát triển luồng chi trả lương thưởng qua Ngân Lượng và tích hợp dịch vụ thanh toán 9Pay.',
+        'Xây dựng đồng bộ dữ liệu lương, thưởng và khoản phạt từ Airtable; gửi thông báo khi dữ liệu lương thưởng thay đổi.',
+        'Tích hợp DocuSign để gửi tài liệu ký điện tử, xử lý access token và webhook.',
       ],
     },
     {
@@ -427,6 +443,11 @@ const vietnamese = {
       role: 'Lập trình viên Backend / DevOps',
       description:
         'Nền tảng chăm sóc giày, lựa chọn dịch vụ, mua phụ kiện và theo dõi tình trạng giày.',
+      highlights: [
+        'Phát triển luồng xử lý đơn hàng Tiki và đồng bộ đơn hàng, sản phẩm/dịch vụ cùng chi tiết thanh toán sang Airtable.',
+        'Xây dựng module gửi OTP qua SMS, lưu mã có thời hạn và giới hạn tần suất gửi lại bằng Redis.',
+        'Mở rộng module nội dung với bài viết, danh mục, hashtag và bình luận; bổ sung module địa chỉ giao hàng.',
+      ],
     },
   ],
   education: {
